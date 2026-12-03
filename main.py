@@ -1,5 +1,7 @@
 import os
 
+# Chosen because it turns a calendar mishap into a tiny time-travel joke: the
+# excuse is funny on its own, and "refused to swap shifts" gives it a punchline.
 LINE = "Sorry I'm late to the meeting — my calendar invited a version of me from next Tuesday, and he refused to swap shifts."
 
 # The gate allows 1-199 characters; fail loudly instead of shipping an invalid entry.
